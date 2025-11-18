@@ -1,0 +1,3 @@
+**/__pycache__
+*.env
+back/yolov8x.pt
